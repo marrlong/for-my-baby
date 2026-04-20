@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person ❤️</title>
+    <style>
+        body {
+            background-color: #fff0f3;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #ff4d6d;
+            font-size: 24px;
+        }
+
+        p {
+            color: #590d22;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        #btnMaaf {
+            background-color: #ff4d6d;
+            color: white;
+            margin-right: 10px;
+        }
+
+        #btnMaaf:hover {
+            background-color: #c9184a;
+            transform: scale(1.1);
+        }
+
+        #btnNo {
+            background-color: #ced4da;
+            color: #495057;
+            position: relative;
+        }
+
+        .heart {
+            color: #ff4d6d;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1 id="headline">Maafin kesalahan aku ya sayang</h1>
+        <p id="pesan">Aku sadar atas kesalahan aku sayang, dan aku akan memperbaiki kesalahan aku yang kemarin sayang, I Love You So Much Baby</p>
+        
+        <div class="buttons">
+            <button id="btnMaaf" onclick="terimaKasih()">Iya, Maafin</button>
+            <button id="btnNo" onmouseover="pindahTombol()">Nggak!</button>
+        </div>
+    </div>
+
+    <script>
+        function pindahTombol() {
+            const btn = document.getElementById('btnNo');
+            // Membuat tombol "Nggak" lari saat didekati kursor
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            
+            btn.style.position = "absolute";
+            btn.style.left = x + "px";
+            btn.style.top = y + "px";
+        }
+
+        function terimaKasih() {
+            document.getElementById('headline').innerHTML = "Yeeey! ❤️";
+            document.getElementById('pesan').innerHTML = "Makasih ya baby udah maafin/senyum. You're always be my number 1 baby";
+            document.getElementById('btnMaaf').style.display = "none";
+            document.getElementById('btnNo').style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
